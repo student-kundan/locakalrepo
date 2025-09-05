@@ -1,0 +1,37 @@
+ * {
+    margin: 0;
+    padding:0;
+ text-decoration: none;
+}
+body{
+    color: white;
+    animation: fadeIn 1s  ease-in-out;
+    background-color: black;
+    background-attachment: fixed;
+}
+Header{
+    width:100%;
+    height:100vh;
+    background-color: transparent;
+    animation: fadeIn 1s  ease-in-out;
+}
+.star{
+    position: absolute;
+    width:2px ;
+    height:2px;
+    background-color:#fff ;
+    animation: twinkle 2s infinite;
+    box-shadow: 0 0 10px 2px rgba(225,255,255,0.5) ;
+}
+@keyframes twinkle{
+    0%{
+        opacity:0.5;
+    }
+    50%{
+        opacity:1;
+
+    }
+    100%{
+        opacity:0.5;
+    }
+}

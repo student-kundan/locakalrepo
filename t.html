@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NodeList Demo</title>
+</head>
+<body>
+  <h1>Fruits</h1>
+  <ul id="fruit-list">
+    <li>Apple</li>
+    <li>Mango</li>
+    <li>Banana</li>
+  </ul>
+
+  <script>
+    // Query all <li> elements
+    let items = document.querySelectorAll("li"); // NodeList
+
+    console.log("NodeList:", items);  // Looks like array
+
+    // Access like array
+    console.log("First item:", items[0].textContent);
+
+    // Iterate with forEach
+    items.forEach(item => {
+      console.log("Fruit:", item.textContent);
+    });
+
+    // Try Array method (will fail directly)
+    // items.map(...) ❌ not available
+    // Need conversion:
+    let arr = Array.from(items);
+    let upper = arr.map(el => el.textContent.toUpperCase());
+    console.log("Uppercase Fruits:", upper);
+  </script>
+</body>
+</html>
